@@ -83,5 +83,3 @@ html,body{overflow-x:clip}
 .k-inf{background:repeating-linear-gradient(135deg,#ead9a6 0 3px,#b8382c 3px 7px);border:1px dashed #ffd9d2}.k-dic{background:#ead9a675;border:1px dashed #f5e9c4}.k-kie{background:#3f8bed80;border:1px solid #b3dcfd}
 
 [data-altezza]{display:flow-root}
-.fonti{margin:12px 0 0;font-size:12px;line-height:1.45;color:var(--ink-2)}.fonti summary{cursor:pointer;font-weight:600;color:var(--ink);padding:6px 0}.fonti ul{margin:4px 0 0;padding:0;list-style:none;columns:2;column-gap:24px}.fonti li{break-inside:avoid;margin:0 0 5px}.fonti a{color:inherit}.fonti summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-@media(max-width:551px){.fonti ul{columns:1}}
